@@ -1,0 +1,11 @@
+# Dev tooling only; the script itself has no runtime dependencies.
+# Dev dependencies (install in a Python 3.12 venv): mypy, pytest
+# Type check: mypy --strict emailSlicer.py    Tests: pytest
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["emailSlicer.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
