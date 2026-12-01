@@ -7,7 +7,7 @@ name = "email-slicer"
 version = "0.1.0"
 description = "Split an email address into its username and domain."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 
 [project.optional-dependencies]
 dev = ["pytest", "mypy"]
@@ -21,4 +21,4 @@ pythonpath = ["."]
 
 [tool.mypy]
 strict = true
-python_version = "3.12"
+python_version = "3.13"
