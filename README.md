@@ -155,3 +155,15 @@ Avinaba Bera
 
 [github-shield]: https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white
 [github-url]: https://github.com/avimax37/email-slicer-python
+
+
+## Development
+
+```
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .[dev]
+python emailSlicer.py
+pytest
+mypy --strict emailSlicer.py tests
+```
