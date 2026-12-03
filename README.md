@@ -67,7 +67,28 @@ python hello.py
 
 VS Code or PyCharm can also be used.
 
+<!-- DEVELOPMENT -->
+
+## Development
+
+```bash
+# create a virtual environment and install dev tooling
+python -m venv .venv
+source .venv/bin/activate
+pip install pytest mypy
+
+# run the script
+python emailSlicer.py
+
+# type-check
+mypy --strict emailSlicer.py
+
+# run tests
+pytest
+```
+
 <!-- CODE -->
+
 
 ## Code
 

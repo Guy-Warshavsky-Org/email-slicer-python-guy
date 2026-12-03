@@ -1,0 +1,15 @@
+[project]
+name = "email-slicer"
+version = "0.1.0"
+description = "Email slicer: splits an email address into username and domain."
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+strict = true
