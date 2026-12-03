@@ -1,8 +1,7 @@
 def slice_email(email: str) -> tuple[str, str] | None:
     """Split an email at the first "@" into (username, domain); None if no "@"."""
-    if email.find("@") != -1:
-        username = email[:email.index("@")]     # username value = from 0 to index < @
-        domain = email[email.index("@") + 1:]   # domain value = from index > @ to end
+    username, separator, domain = email.partition("@")   # split at the first "@"
+    if separator:
         return username, domain
     return None
 
