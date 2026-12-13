@@ -44,6 +44,20 @@ Use the link to download Visual Studio Code.
 
 [![Visual Studio Code][visual studio code-shield]][visual studio code-url]
 
+<!-- DEVELOPMENT -->
+
+## Development Setup
+
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements-dev.txt
+
+python emailSlicer.py            # run the app
+pytest                           # run the tests
+mypy --strict emailSlicer.py     # type-check
+```
+
 <!-- USAGE -->
 
 ## Usage
